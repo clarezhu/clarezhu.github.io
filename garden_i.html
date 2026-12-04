@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+  <div id="content"></div>
+
+  <script type="text/markdown" id="markdown">
+# Field Notes from the Garden, vol. i
+*December 3, 2026*
+
+## KPIs
+- Weeks elapsed: 6 (of 104)
+- Unique-city wakeups: 4
+- Ironmans completed: Currently 0.0
+
+## Flora
+- Charley IV *Epipremnum aureum*
+- Charley V *Chlorophytum comosum*
+- Charley VI *Aglaonema ???*
+- Whiskey I *Bacopa monnieri*
+- Whiskey II *Nymphaea zenkeri*
+
+## Fauna
+- Peter *Poecilia wingei*
+- Paul *Poecilia wingei*
+- Mathilde *Pomacea diffusa* 
+  </script>
+
+  <script>
+    document.getElementById("content").innerHTML =
+      marked.parse(document.getElementById("markdown").textContent);
+  </script>
+
+</body>
+</html>
